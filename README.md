@@ -52,18 +52,4 @@ Conclusion :
 
 From this practical, we learned that every sorting algorithm has its own advantages and disadvantages. Bubble Sort, Selection Sort, and Insertion Sort are simple but slower for large datasets. Merge Sort and Quick Sort are faster and more efficient for large datasets. We also understood that choosing the right sorting algorithm depends on the size of the data and the application requirements.
 
-PRACTICAL 2 :
 
-Summary :
-
-In this practical, we implemented Linear Search and Binary Search algorithms and compared their execution time.
-
-Linear Search checks each element one by one until the element is found.(Best Case: O(1)Average Case: O(n)Worst Case: O(n))
-
-Binary Search searches by dividing the sorted array into two halves, so it is faster.(Best Case: O(1) Average Case: O(log n)Worst Case: O(log n))
-
-Linear Search works on both sorted and unsorted arrays. Binary Search works only on sorted arrays.
-
-Conclusion :
-
-Linear Search is simple and works on both sorted and unsorted arrays. Binary Search is faster but works only on sorted arrays. The time analysis shows that Binary Search takes less time than Linear Search. Therefore, Binary Search is better for large sorted data, while Linear Search is suitable for small or unsorted data.
